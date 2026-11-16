@@ -1,38 +1,55 @@
-# Viikko 45 · 2.–6.11.
+# Viikko 47 · 16.–20.11.
 
 [Merkinnät]
 L = Laktoositon
 G = Gluteeniton
+K = Kasvis
 M = Maidoton
 VL = Vähälaktoosinen
-V = Vegaaninen
+Ve = Vegaaninen
 
 [Maanantai]
-Lohikeitto ja leipä | L
-Uunilohi ja sitruunakastike | G, L
-Kasviscurry ja riisi | V, G, M
-Perunat ja tuore salaatti | V, G, M
+Vuohenjuusto-tomaattikeitto | L,G,K 
+Banh mi: Vietnamilainen grillattu kassler patonki | L
+Kermainen broileripasta | L,G
+Yrttivoi keitetyt perunat |  L, G, K
+Tofu kasviksia wokki | Ve, G, L
+Jasmiininriisi | M,G, Ve
+Talon marja jogurtti mouse | L, K
 
 [Tiistai]
-Karjalanpaisti | L, G
-Kanasalaatti | G, VL
-Linssipata | V, M
-Perunamuusi | G, L
+Wonton keitto: Aasialainen kananyytti | L, M
+Teriyaki Kanavarraat | L,G
+Jasmiininriisi | M,G, Ve
+Talon lihapullat (100% naudan) pippurikastikkeessa | L,G 
+Perunamuusi | L,G,K
+Pinaattiletut | L
+Puolukkasurvos M,G,Ve
+Rypälepannacotta | L, G 
 
 [Keskiviikko]
-Metsäsienikeitto | G
-Porsaan ulkofilee ja pippurikastike | VL
-Kasvispihvit | V, M
-Bataattiranskalaiset | V, G, M
+Thaimaalainen kana-kookoskeitto | M,G
+Pannulla paistettua pangasiusta kala yrteillä | L, M, 
+Tilli voi peruna | L, G, Ve
+Inkiväri kanapaisti | G,L M,
+Jasmiiniriisiä | M,G,Ve
+Kasvisquesadillat paputäytteellä ja juustolla | L, K 
+Tiramisu| L, K
 
 [Torstai]
-Hernekeitto | G
-Paistettu kuha | G, L
-Falafel-kulho | V, M
-Pannukakku ja hillo | VL
+Hernekeitto savupotkalla ja silputtua sipulia | L,G,M
+Pulled Pork hodari suolakurkku majoneesi L 
+Ranskalaiset | L, G, Ve
+Kanaa ja maapähkinäkastiketta L, G 
+Jasmiiniriisi | M,G, Ve
+Kermainen sienirisotto | L, K, G
+Pannukakkua, talon marjahilloa ja kermavaahtoa | L
 
 [Perjantai]
-Lihapullat ja puolukat | M
-Savulohipasta | VL
-Tofu-wok | V, M
-Kauden salaatti | V, G, M
+Aito vietnamilainen Pho-keitto ja tuoreita yrttejä | L,G
+Paneroitu porsaanleike ja yrttivoi | L, G 
+Kerma uuniperuna | L, G K
+Chikin Nanban: Japanilainen hapanimelä kana | L, G
+Jasmiiniriisiä | M,G,Ve 
+Pinaatti -kasvis munakas | G, L, K
+Porkkanakakku | L,K
