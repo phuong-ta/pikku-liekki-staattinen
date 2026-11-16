@@ -14,7 +14,7 @@ export default function Hero() {
           </div>
         </div>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1000&q=75" alt="Ravintola Pikku Liekki" className="aspect-[4/3] w-full rounded-3xl object-cover shadow-xl" />
+        <img src="/gallery/piha.jpg" alt="Ravintola Pikku Liekki" className="aspect-[4/3] w-full rounded-3xl object-cover shadow-xl" />
       </div>
     </section>
   );
