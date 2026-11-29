@@ -1,4 +1,4 @@
-# Viikko 48 · 23.–27.11.2026
+# Viikko 49 · 30.11–04.12.2026
 
 [Merkinnät]
 L = Laktoositon
@@ -9,49 +9,48 @@ VL = Vähälaktoosinen
 Ve = Vegaaninen
 
 [Maanantai]
-Kermainen lohikeitto | L,G
-Nacho pelti naudan jauhelihalla cheddar juustokastikkeella | L, G
-Tuore tomaattisalsa M,G,Ve
-Marry me kana | L,G
+Tom kha: Thaimalainen kookoskeitto kanalla ja kasviksilla | M,G
+Kanaa aurajuustokastikkeessa | L,G
+Keitetty peruna| M, G, Ve
+Hapanimelä Porsaanulkofile | M,G
 Jasmiininriisi | M,G, Ve
-Pesto pasta | L, K
-Talon päärynäpiirakka suolaisella kinuskilla | L, K
+Sienipiirakka | L, K
+Banoffee | L, K
 
 [Tiistai]
-Myskikurpitsakeitto | L, G, K
-Täytetty porsaan ulkofilee yrtillä | L,G
-Paahdettu perunat  | M,G, Ve
-Korealaista seesamkanaa | L,G, M
+Tomaatti-vuohenjuustokeitto | L, G, K
+Hampurilainen Talon naudanjauhelihapihvilla | L
+Ranskalaiset | M,G, Ve
+Aioli-majoneesi | M,G,Ve
+Kanavartaat sataykastikkeella (sis. maapähkinä) | G, M
 Jasmiiniriisi | M, G, Ve
-Punajuuripiirakka | L, K
-Mangotriffle L, K 
+Juusto-juuresvuoka | L, K
+Mangorahka | L, K, G
 
 [Keskiviikko]
-Kermainen sienikeitto | L, G
-Pannulla paistettua puna-ahven kala yrteillä | L, M, G
-Tartar-kastike L,G,K
+Kavissosekeitto | L, G, K
+Lohikuisaus | L, G
+Yli kypsä naudan Chuck Roll | L,G
+Punaviini-kastike | L,G,K
 Perunamuusi | L, G, K
-Rapea kevätkääryleet porsaan kaslerilla ja kasviksilla | L, M
-Jasmiiniriisiä | M,G,Ve
-Linssi-punajuuri pihvi | L, K 
-Mustapippuri-sitruuna jogurtti | L,G,K 
-Glögi pannacotta| L, G
+Tomaatti-mozzarella pasta | L, K 
+Omenapiirakka| L, K
+Vaniljakermavaahtoa | L,G, K
 
 [Torstai]
 Hernekeitto savupotkalla ja silputtua sipulia | L,G,M
-Kukkoa viinissä | L, G 
+Parmesaanikana tomaattikastikkeessa | L, G 
 Paahdettuja juureksia | M, G, Ve
-Com tam: Grillattu porsaan kassler pihvi paistetulla kananmunalla | L, G 
+Sanghai possu | L, M
 Jasmiiniriisi | M,G, Ve
-Okonomi japanilainen kasvislettu | M, K
-BBQ-kastike ja majoneesi | L
+Paistettua riisiä, kasviksilla ja kanamunalla | M, G, K
 Pannukakkua, talon marjahilloa ja kermavaahtoa | L, K
 
 [Perjantai]
 Aito vietnamilainen Pho-keitto ja tuoreita yrttejä | M,G
-Porsaan lehtipihvit, bearnaisekastike | L, G 
-Ranskalaiset | M,G,Ve
-Intialainen butter chicken | L, G
+Murea porsaan ulkofileepihvi, herkkusienikastikke | L, G 
+Valkosipuli uuniperuna | M,G,K
+Rapea kanapaisteleike voi-valkoisipulikastikkeessa | L, G
 Jasmiiniriisiä | M,G,Ve 
-Kasvis Pad Thai & Pähkinärouhe | M,G,Ve
-Sitruunamoussekakku  | L,K
+Kasvis Pannang curry | M,G,Ve
+Suklaatorttu  | L,K
