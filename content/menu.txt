@@ -1,4 +1,4 @@
-# Viikko 49 · 30.11–04.12.2026
+# Viikko 50 · 07-11.12.2026
 
 [Merkinnät]
 L = Laktoositon
@@ -9,48 +9,50 @@ VL = Vähälaktoosinen
 Ve = Vegaaninen
 
 [Maanantai]
-Tom kha: Thaimalainen kookoskeitto kanalla ja kasviksilla | M,G
-Kanaa aurajuustokastikkeessa | L,G
-Keitetty peruna| M, G, Ve
-Hapanimelä Porsaanulkofile | M,G
+Pinaattikeitto | L, G, K
+Keitetyt kananmunat | L,, G, K
+Murea porsaan ulkofilettä sinappikastikkeella | L, G
+Paahdettu peruna| M, G, Ve
+Kanaa Piccata eli kanaa sitruunaisessa kapriskastikkeessa | L,G
 Jasmiininriisi | M,G, Ve
-Sienipiirakka | L, K
-Banoffee | L, K
+Kasvis- juusto Quesadilla | L, K
+Mangotriple | L, K
 
 [Tiistai]
-Tomaatti-vuohenjuustokeitto | L, G, K
-Hampurilainen Talon naudanjauhelihapihvilla | L
-Ranskalaiset | M,G, Ve
-Aioli-majoneesi | M,G,Ve
-Kanavartaat sataykastikkeella (sis. maapähkinä) | G, M
+Herkkusienikeitto | L, G, K
+Lindström-jauhelihapihvi punaviinikastikkeella | L, G
+Perunamuusi | L, G, K
+Rapea Kananpaistileike currykastikkeella | M ,G
 Jasmiiniriisi | M, G, Ve
-Juusto-juuresvuoka | L, K
-Mangorahka | L, K, G
+Kasvis Bolognesepasta | L, G, K
+Talon tiramisukakku | L, K, G
 
 [Keskiviikko]
-Kavissosekeitto | L, G, K
-Lohikuisaus | L, G
-Yli kypsä naudan Chuck Roll | L,G
-Punaviini-kastike | L,G,K
+Siskonmakkarakeitto | M, G
+Voilla paistettu muikku | L, G
 Perunamuusi | L, G, K
-Tomaatti-mozzarella pasta | L, K 
-Omenapiirakka| L, K
+Vietnamilainen Porsaanlihavaraat | M, G
+Jasmiiniriisi | M,G, Ve
+Talon pinaattilettu | L, K
+Puolukkasurvos | M, G, Ve
+Mansikkapiirakka | L, K
 Vaniljakermavaahtoa | L,G, K
 
 [Torstai]
-Hernekeitto savupotkalla ja silputtua sipulia | L,G,M
-Parmesaanikana tomaattikastikkeessa | L, G 
+Hernekeitto savupotkalla ja silputtua sipulia | M, G
+Rapea porsaankylki omenakastikkeella | M, G 
 Paahdettuja juureksia | M, G, Ve
-Sanghai possu | L, M
+Karaage-kana | M, G
 Jasmiiniriisi | M,G, Ve
-Paistettua riisiä, kasviksilla ja kanamunalla | M, G, K
+Sieni- ja kasvissekoitettu riisinuudeli talon kastikkeella | M, K
 Pannukakkua, talon marjahilloa ja kermavaahtoa | L, K
 
 [Perjantai]
 Aito vietnamilainen Pho-keitto ja tuoreita yrttejä | M,G
-Murea porsaan ulkofileepihvi, herkkusienikastikke | L, G 
-Valkosipuli uuniperuna | M,G,K
-Rapea kanapaisteleike voi-valkoisipulikastikkeessa | L, G
+Wieninleike | L, G 
+Béarnaise-kastike | L, G
+Kermainen uuniperuna | L, G, K
+Kung Pao chicken: kiinalainen paistettu kana kasviksilla | M
 Jasmiiniriisiä | M,G,Ve 
-Kasvis Pannang curry | M,G,Ve
-Suklaatorttu  | L,K
+Bataattilettu suolakurkkumajoneesi | L, K
+Pannacotta ja mansikkakastike | L, G, K
